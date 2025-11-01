@@ -1,7 +1,23 @@
-.btn{
-  background:var(--qt-black);color:var(--qt-green);border:1px solid var(--qt-black);
-  border-radius:var(--radius);padding:10px 16px;font-weight:600;cursor:pointer;
-  box-shadow:var(--shadow);transition:transform .06s ease, box-shadow .2s ease;
+/* Import Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.btn {
+  background: var(--qt-black);
+  color: var(--qt-green);
+  border: 1px solid var(--qt-black);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif; /* Ensure Poppins is applied */
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.06s ease, box-shadow 0.2s ease;
 }
-.btn:hover{ transform:translateY(-1px); }
-.btn:active{ transform:translateY(0); }
+
+.btn:hover { 
+  transform: translateY(-1px); 
+}
+
+.btn:active { 
+  transform: translateY(0); 
+}
